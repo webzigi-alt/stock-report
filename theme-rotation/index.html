@@ -225,7 +225,7 @@ svg.spk circle{fill:var(--bar)}
     <div class="op-scroll"><table class="op-wl"><caption>관심 종목 <span style="font-weight:400;color:var(--muted,#777);font-size:11px">12/30 종가·순매수, KRX 종가</span></caption>
       <thead><tr><th>종목</th><th class="num">종가</th><th class="num">등락</th><th class="num">외국인</th><th class="num">기관</th></tr></thead><tbody><tr><th scope='row'>삼성전자</th><td class='num'>176,100</td><td class='num dn'>−2.76%</td><td class='num dn'>−2,787억</td><td class='num dn'>−4,316억</td></tr><tr><th scope='row'>SK하이닉스</th><td class='num'>1,124,000</td><td class='num dn'>−2.85%</td><td class='num up'>+58억</td><td class='num dn'>−4,346억</td></tr><tr><th scope='row'>삼성전기</th><td class='num'>888,000</td><td class='num dn'>−3.58%</td><td class='num dn'>−645억</td><td class='num dn'>−1,436억</td></tr><tr><th scope='row'>태성</th><td class='num'>51,900</td><td class='num up'>+7.01%</td><td class='num up'>+88억</td><td class='num up'>+27억</td></tr><tr><th scope='row'>서진시스템</th><td class='num'>37,950</td><td class='num up'>+7.97%</td><td class='num up'>+30억</td><td class='num up'>+86억</td></tr></tbody></table></div>
   </div>
-  <p class="op-disc">특징주 표(장중 값)와 KRX·한국투자증권 자료로 집계한 과거 통계이며 투자 권유가 아닙니다. 아래 본문에 근거와 표가 있습니다.</p>
+  <p class="op-disc">특징주 표(장중 값)와 KRX·한국투자증권 자료로 집계한 과거 통계이며 투자 권유가 아닙니다. 아래 본문에 테마 지도와 조건, 종목 표가 있습니다.</p>
 </section>
 
 
@@ -244,46 +244,23 @@ svg.spk circle{fill:var(--bar)}
 </section>
 
 <section>
-  <h2>테마 판정과 재급등 확률</h2>
-  <p class="lede">하루 5종목 이상 오른 날을 급등으로 보고, 급등 뒤 3거래일 안에 다시 5종목 이상 오른 비율을 평소(아무 날에서 3거래일 안에 급등이 나온 비율)와 견줬습니다. 3거래일이 아직 지나지 않은 급등은 오른쪽에 따로 적었습니다.</p>
-  <div class="tw"><table class="t">
-    <thead><tr><th>섹터</th><th>판정</th><th>3일 안 재급등</th><th>평소</th><th>배수</th><th>95% 오차 범위</th><th>마지막 급등</th><th>판정 중인 급등</th></tr></thead>
-    <tbody><tr><th scope='row'>반도체</th><td><span class='pill wave'>불확실</span></td><td class='num'><b>84%</b> <span class='dim'>27/32</span></td><td class='num'>72%</td><td class='num'>1.2배</td><td class='num'>68% ~ 93%</td><td class='num'>12/21 · 5종목</td><td>–</td></tr>
-<tr><th scope='row'>한한령·중국소비</th><td><span class='pill gone'>참고</span></td><td class='num'><b>83%</b> <span class='dim'>5/6</span></td><td class='num'>11%</td><td class='num'>7.3배</td><td class='num'>44% ~ 97%</td><td class='num'>11/26 · 11종목</td><td>–</td></tr>
-<tr><th scope='row'>로봇·피지컬AI</th><td><span class='pill wave'>불확실</span></td><td class='num'><b>83%</b> <span class='dim'>19/23</span></td><td class='num'>65%</td><td class='num'>1.3배</td><td class='num'>63% ~ 93%</td><td class='num'>12/29 · 6종목</td><td>12/29 6종목 (판정 1/4~1/5)</td></tr>
-<tr><th scope='row'>보안·양자</th><td><span class='pill wave'>불확실</span></td><td class='num'><b>75%</b> <span class='dim'>15/20</span></td><td class='num'>54%</td><td class='num'>1.4배</td><td class='num'>53% ~ 89%</td><td class='num'>12/30 · 9종목</td><td>12/28 7종목 (이미 재급등 12/30), 12/30 9종목 (판정 1/4~1/6)</td></tr>
-<tr><th scope='row'>제약·바이오</th><td><span class='pill gone'>우위 없음</span></td><td class='num'><b>71%</b> <span class='dim'>20/28</span></td><td class='num'>73%</td><td class='num'>1.0배</td><td class='num'>53% ~ 85%</td><td class='num'>12/30 · 19종목</td><td>12/28 16종목 (이미 재급등 12/29), 12/29 12종목 (이미 재급등 12/30), 12/30 19종목 (판정 1/4~1/6)</td></tr>
-<tr><th scope='row'>상폐 유예</th><td><span class='pill lead'>우위 있음</span></td><td class='num'><b>67%</b> <span class='dim'>4/6</span></td><td class='num'>15%</td><td class='num'>4.4배</td><td class='num'>30% ~ 90%</td><td class='num'>12/1 · 7종목</td><td>–</td></tr>
-<tr><th scope='row'>AI·SW</th><td><span class='pill wave'>불확실</span></td><td class='num'><b>50%</b> <span class='dim'>3/6</span></td><td class='num'>20%</td><td class='num'>2.5배</td><td class='num'>19% ~ 81%</td><td class='num'>12/30 · 5종목</td><td>12/29 5종목 (이미 재급등 12/30), 12/30 5종목 (판정 1/4~1/6)</td></tr>
-<tr><th scope='row'>광통신·통신장비</th><td><span class='pill wave'>불확실</span></td><td class='num'><b>43%</b> <span class='dim'>3/7</span></td><td class='num'>24%</td><td class='num'>1.8배</td><td class='num'>16% ~ 75%</td><td class='num'>11/30 · 7종목</td><td>–</td></tr>
-<tr><th scope='row'>2차전지</th><td><span class='pill gone'>우위 없음</span></td><td class='num'><b>36%</b> <span class='dim'>4/11</span></td><td class='num'>41%</td><td class='num'>0.9배</td><td class='num'>15% ~ 65%</td><td class='num'>12/29 · 9종목</td><td>12/29 9종목 (판정 1/4~1/5)</td></tr>
-<tr><th scope='row'>우주항공</th><td><span class='pill gone'>우위 없음</span></td><td class='num'><b>20%</b> <span class='dim'>1/5</span></td><td class='num'>19%</td><td class='num'>1.1배</td><td class='num'>4% ~ 62%</td><td class='num'>12/29 · 5종목</td><td>12/29 5종목 (판정 1/4~1/5)</td></tr>
-<tr><th scope='row'>연료전지</th><td><span class='pill gone'>우위 없음</span></td><td class='num'><b>0%</b> <span class='dim'>0/5</span></td><td class='num'>19%</td><td class='num'>0.0배</td><td class='num'>0% ~ 43%</td><td class='num'>12/1 · 9종목</td><td>–</td></tr>
-<tr><th scope='row'>희토류</th><td><span class='pill gone'>참고</span></td><td class='num'><b>100%</b> <span class='dim'>1/1</span></td><td class='num'>6%</td><td class='num'>–</td><td class='num'>–</td><td class='num'>12/28 · 7종목</td><td>12/28 7종목 (판정 1/4)</td></tr>
-<tr><th scope='row'>태양광</th><td><span class='pill gone'>참고</span></td><td class='num'><b>50%</b> <span class='dim'>1/2</span></td><td class='num'>9%</td><td class='num'>–</td><td class='num'>–</td><td class='num'>12/29 · 5종목</td><td>12/29 5종목 (판정 1/4~1/5)</td></tr>
-</tbody>
-  </table></div>
-  <p class="note">판정은 배수 1.3배 이상이면서 오차 범위(윌슨 95%) 아래 끝이 평소보다 높으면 "우위 있음", 배수만 높으면 "불확실", 그 밖은 "우위 없음"입니다. 급등 표본 5번 미만 섹터는 판정 중인 급등이 있을 때만 "참고"로 실었습니다. 상폐 유예(6번 중 4번, 오차 범위 아래 끝 30% 대 평소 15%)는 급등 뒤 확률이 오차 범위까지 평소보다 높았습니다. AI·SW, 광통신·통신장비, 보안·양자, 로봇·피지컬AI, 반도체는 배수가 1.2~2.5배지만 오차 범위 안에 평소 확률이 들어 있어 아직 우연과 구분되지 않습니다. 우주항공, 제약·바이오, 2차전지, 연료전지는 급등 뒤 확률이 평소와 같거나 낮습니다. 한한령·중국소비는 6번 중 5번 다시 돌았지만 판정된 급등이 전부 10거래일 안에 몰린 한 흐름이라 독립된 표본으로 보지 않고 참고로 뒀습니다. 상폐 유예는 10월과 11/30 두 번의 정책 소식에서 나온 숫자이고 종목 대부분이 거래대금 100억원 미만이라, 판정은 '우위 있음'이어도 매매 신호로 쓰기는 어렵습니다.</p>
-</section>
-
-<section>
   <h2>테마 생사와 주도주 후보 <span class="pill p-flat">우위 미확인 · 추적용</span></h2>
   <p class="lede">12/30 KRX 종가 기준입니다. 살아 있는 테마는 테마 종목 묶음(최근 30거래일 안에 그 테마로 표에 오른 종목)이 20일선 위이고 최근 10거래일 안에 3종목 이상 오른 날이 있는 테마입니다. <b>과거 검증(10/1~12/10)에서 이 기준의 눌림목 매수는 코스닥 지수를 이기지 못했습니다</b>(실제 일봉 176건, 코스닥 대비 −0.39%. 주도주로 뽑힌 날 바로 사면 −1.8%). 매수 신호가 아니라 앞으로의 결과를 쌓아 보려는 목록입니다.</p>
   <div class="tw"><table class="t">
     <thead><tr><th>살아 있는 테마</th><th>묶음 20일 평균 대비</th><th>10일 내 최대</th><th>주도주 후보 (시총 3,000억 이상 중 5거래일 거래대금 1위·상승률 1위)</th></tr></thead>
-    <tbody><tr><th scope='row'>제약·바이오</th><td class='num'>+20.7%</td><td class='num'>45종목</td><td><b>바이넥스</b> 11,490원 <span class='up'>+30.0%</span><br><span class='dim'>5일선 9,010 · 10일선 8,569 · 20일선 8,382 · 이전 저점 7,950</span><br><b>삼성에피스홀딩스</b> 490,000원 <span class='up'>+7.9%</span><br><span class='dim'>5일선 443,311 · 10일선 404,021 · 20일선 389,357 · 이전 저점 353,040</span></td></tr>
+    <tbody><tr><th scope='row'>제약·바이오</th><td class='num'>+20.7%</td><td class='num'>45종목</td><td><b>삼성에피스홀딩스</b> 490,000원 <span class='up'>+7.9%</span><br><span class='dim'>5일선 443,311 · 10일선 404,021 · 20일선 389,357 · 이전 저점 353,040</span><br><b>바이넥스</b> 11,490원 <span class='up'>+30.0%</span><br><span class='dim'>5일선 9,010 · 10일선 8,569 · 20일선 8,382 · 이전 저점 7,950</span></td></tr>
 <tr><th scope='row'>희토류</th><td class='num'>+17.2%</td><td class='num'>9종목</td><td><b>LS에코에너지</b> 58,500원 <span class='up'>+2.3%</span><br><span class='dim'>5일선 53,380 · 10일선 46,934 · 20일선 43,960 · 이전 저점 39,599</span></td></tr>
-<tr><th scope='row'>AI·SW</th><td class='num'>+15.1%</td><td class='num'>5종목</td><td><b>래블업</b> 23,100원 <span class='up'>+21.0%</span><br><span class='dim'>5일선 19,066 · 10일선 18,018 · 20일선 15,074 · 이전 저점 14,501</span><br><b>제논</b> 50,100원 <span class='up'>+29.8%</span><br><span class='dim'>5일선 – · 10일선 – · 20일선 – · 이전 저점 22,850</span></td></tr>
-<tr><th scope='row'>원전·대미투자발전</th><td class='num'>+13.9%</td><td class='num'>7종목</td><td><b>현대건설</b> 90,800원 <span class='dn'>-2.7%</span> <span class='pill p-up'>눌림 신호 5일선</span><br><span class='dim'>5일선 90,800 · 10일선 85,538 · 20일선 82,659 · 이전 저점 75,397</span><br><b>두산에너빌리티</b> 55,800원 <span class='dn'>-0.2%</span> <span class='pill p-up'>눌림 신호 5일선</span><br><span class='dim'>5일선 55,159 · 10일선 52,707 · 20일선 51,154 · 이전 저점 47,790</span></td></tr>
-<tr><th scope='row'>우주항공</th><td class='num'>+13.7%</td><td class='num'>5종목</td><td><b>아주IB투자</b> 5,270원 <span class='up'>+1.9%</span><br><span class='dim'>5일선 4,946 · 10일선 4,458 · 20일선 3,930 · 이전 저점 3,855</span><br><b>알멕</b> 71,000원 <span class='up'>+3.2%</span><br><span class='dim'>5일선 59,418 · 10일선 55,409 · 20일선 51,842 · 이전 저점 47,598</span></td></tr>
+<tr><th scope='row'>AI·SW</th><td class='num'>+15.1%</td><td class='num'>5종목</td><td><b>제논</b> 50,100원 <span class='up'>+29.8%</span><br><span class='dim'>5일선 – · 10일선 – · 20일선 – · 이전 저점 22,850</span><br><b>래블업</b> 23,100원 <span class='up'>+21.0%</span><br><span class='dim'>5일선 19,066 · 10일선 18,018 · 20일선 15,074 · 이전 저점 14,501</span></td></tr>
+<tr><th scope='row'>원전·대미투자발전</th><td class='num'>+13.9%</td><td class='num'>7종목</td><td><b>두산에너빌리티</b> 55,800원 <span class='dn'>-0.2%</span> <span class='pill p-up'>눌림 신호 5일선</span><br><span class='dim'>5일선 55,159 · 10일선 52,707 · 20일선 51,154 · 이전 저점 47,790</span><br><b>현대건설</b> 90,800원 <span class='dn'>-2.7%</span> <span class='pill p-up'>눌림 신호 5일선</span><br><span class='dim'>5일선 90,800 · 10일선 85,538 · 20일선 82,659 · 이전 저점 75,397</span></td></tr>
+<tr><th scope='row'>우주항공</th><td class='num'>+13.7%</td><td class='num'>5종목</td><td><b>알멕</b> 71,000원 <span class='up'>+3.2%</span><br><span class='dim'>5일선 59,418 · 10일선 55,409 · 20일선 51,842 · 이전 저점 47,598</span><br><b>아주IB투자</b> 5,270원 <span class='up'>+1.9%</span><br><span class='dim'>5일선 4,946 · 10일선 4,458 · 20일선 3,930 · 이전 저점 3,855</span></td></tr>
 <tr><th scope='row'>자율주행·전기차</th><td class='num'>+12.1%</td><td class='num'>6종목</td><td><span class="dim">시총 3,000억 이상 종목 없음</span></td></tr>
-<tr><th scope='row'>2차전지</th><td class='num'>+11.9%</td><td class='num'>9종목</td><td><b>삼성SDI</b> 473,500원 <span class='up'>+0.6%</span><br><span class='dim'>5일선 444,700 · 10일선 456,452 · 20일선 461,290 · 이전 저점 420,492</span><br><b>알멕</b> 71,000원 <span class='up'>+3.2%</span><br><span class='dim'>5일선 59,418 · 10일선 55,409 · 20일선 51,842 · 이전 저점 47,598</span></td></tr>
+<tr><th scope='row'>2차전지</th><td class='num'>+11.9%</td><td class='num'>9종목</td><td><b>알멕</b> 71,000원 <span class='up'>+3.2%</span><br><span class='dim'>5일선 59,418 · 10일선 55,409 · 20일선 51,842 · 이전 저점 47,598</span><br><b>삼성SDI</b> 473,500원 <span class='up'>+0.6%</span><br><span class='dim'>5일선 444,700 · 10일선 456,452 · 20일선 461,290 · 이전 저점 420,492</span></td></tr>
 <tr><th scope='row'>보안·양자</th><td class='num'>+11.3%</td><td class='num'>11종목</td><td><b>엔키화이트햇</b> 115,400원 <span class='up'>+5.4%</span><br><span class='dim'>5일선 105,538 · 10일선 91,889 · 20일선 – · 이전 저점 64,698</span><br><b>지니언스</b> 91,400원 <span class='up'>+17.9%</span><br><span class='dim'>5일선 77,458 · 10일선 70,188 · 20일선 67,179 · 이전 저점 60,498</span></td></tr>
 <tr><th scope='row'>철강·강관·LNG</th><td class='num'>+10.9%</td><td class='num'>5종목</td><td><b>현대제철</b> 32,550원 <span class='up'>+2.5%</span><br><span class='dim'>5일선 31,851 · 10일선 30,906 · 20일선 30,125 · 이전 저점 29,450</span></td></tr>
-<tr><th scope='row'>태양광</th><td class='num'>+10.5%</td><td class='num'>5종목</td><td><b>한화솔루션</b> 27,300원 <span class='up'>+0.4%</span><br><span class='dim'>5일선 24,390 · 10일선 23,471 · 20일선 23,274 · 이전 저점 22,301</span><br><b>HD현대에너지솔루션</b> 113,100원 <span class='up'>+3.6%</span><br><span class='dim'>5일선 95,061 · 10일선 89,932 · 20일선 87,933 · 이전 저점 81,500</span></td></tr>
-<tr><th scope='row'>지주사</th><td class='num'>+9.0%</td><td class='num'>5종목</td><td><b>코오롱</b> 28,900원 <span class='up'>+12.0%</span><br><span class='dim'>5일선 25,008 · 10일선 22,553 · 20일선 21,852 · 이전 저점 19,388</span><br><b>삼성에피스홀딩스</b> 490,000원 <span class='up'>+7.9%</span><br><span class='dim'>5일선 443,311 · 10일선 404,021 · 20일선 389,357 · 이전 저점 353,040</span></td></tr>
+<tr><th scope='row'>태양광</th><td class='num'>+10.5%</td><td class='num'>5종목</td><td><b>HD현대에너지솔루션</b> 113,100원 <span class='up'>+3.6%</span><br><span class='dim'>5일선 95,061 · 10일선 89,932 · 20일선 87,933 · 이전 저점 81,500</span><br><b>한화솔루션</b> 27,300원 <span class='up'>+0.4%</span><br><span class='dim'>5일선 24,390 · 10일선 23,471 · 20일선 23,274 · 이전 저점 22,301</span></td></tr>
+<tr><th scope='row'>지주사</th><td class='num'>+9.0%</td><td class='num'>5종목</td><td><b>삼성에피스홀딩스</b> 490,000원 <span class='up'>+7.9%</span><br><span class='dim'>5일선 443,311 · 10일선 404,021 · 20일선 389,357 · 이전 저점 353,040</span><br><b>코오롱</b> 28,900원 <span class='up'>+12.0%</span><br><span class='dim'>5일선 25,008 · 10일선 22,553 · 20일선 21,852 · 이전 저점 19,388</span></td></tr>
 <tr><th scope='row'>로봇·피지컬AI</th><td class='num'>+7.8%</td><td class='num'>6종목</td><td><b>노타</b> 23,550원 <span class='dn'>-0.6%</span><br><span class='dim'>5일선 20,543 · 10일선 19,276 · 20일선 17,396 · 이전 저점 17,369</span><br><b>현대차</b> 317,500원 <span class='dn'>-0.2%</span> <span class='pill p-up'>눌림 신호 5일선</span><br><span class='dim'>5일선 317,912 · 10일선 302,309 · 20일선 287,440 · 이전 저점 265,002</span></td></tr>
-<tr><th scope='row'>반도체</th><td class='num'>+3.8%</td><td class='num'>15종목</td><td><b>파두</b> 32,950원 <span class='dn'>-3.6%</span><br><span class='dim'>5일선 33,658 · 10일선 33,292 · 20일선 32,713 · 이전 저점 29,743</span><br><b>HLB이노베이션</b> 18,180원 <span class='up'>+12.4%</span><br><span class='dim'>5일선 15,944 · 10일선 15,915 · 20일선 17,229 · 이전 저점 14,951</span></td></tr>
+<tr><th scope='row'>반도체</th><td class='num'>+3.8%</td><td class='num'>15종목</td><td><b>HLB이노베이션</b> 18,180원 <span class='up'>+12.4%</span><br><span class='dim'>5일선 15,944 · 10일선 15,915 · 20일선 17,229 · 이전 저점 14,951</span><br><b>파두</b> 32,950원 <span class='dn'>-3.6%</span><br><span class='dim'>5일선 33,658 · 10일선 33,292 · 20일선 32,713 · 이전 저점 29,743</span></td></tr>
 </tbody>
   </table></div>
   <p class="note">표는 최근 10거래일 안에 5종목 이상 급등한 날이 있는 테마만 실었습니다. <b>살아 있으나 급등이 약한 테마</b>: 자동차부품, 남북경협, 건설·인프라, 방산, 광통신·통신장비. <b>죽은 테마 17개</b>: 창투사, 가상자산·STO, 지수편입, 지역화폐, 상폐 유예, 연료전지, 풍력, 데이터센터, AI글라스·부정행위차단, 게임·콘텐츠, 전력설비, 한한령·중국소비, 핵융합·초전도, 화장품, 항공, 여행·면세, 재건·건설기계. 눌림 신호는 종가 기준 근사입니다(전일 대비 하락 + 거래대금 감소 + 종가가 이평선의 −2%~+3% + 직전 10거래일 종가 저점 위). 청산 기준은 이전 저점 이탈 또는 5거래일째 종가입니다. <b>실전 추적(12/18~, 청산은 최대 5거래일)</b>: 전체 신호 48건 중 청산 15건 평균 +2.5%·코스닥 대비 +2.2% / 코스닥 방어 국면 제외 48건 중 청산 15건 평균 +2.5%·코스닥 대비 +2.2% / 10일선 신호만 19건 중 청산 6건 평균 +2.9%·코스닥 대비 +2.2%. 세 집계 모두 기준을 바꾸지 않고 쌓기만 합니다.</p>
@@ -291,7 +268,7 @@ svg.spk circle{fill:var(--bar)}
 
 <section>
   <h2>앞으로 볼 조건</h2>
-  <p class="lede">과거 82거래일에서 반복된 것만 적었습니다. 표본이 작아서 예측이 아니라 확인할 조건으로 읽어야 합니다. 12/30(수)까지 기준입니다. 다음 판정일은 1/4(월)·1/5(화)·1/6(수)입니다.</p>
+  <p class="lede">과거 82거래일에서 반복된 것만 적었습니다. 표본이 작아서 예측이 아니라 확인할 조건으로 읽어야 합니다. "평소"는 아무 날이나 골랐을 때 3거래일 안에 급등이 나온 비율이고, "불확실"은 평소보다 높지만 우연일 수 있다는 뜻입니다. 12/30(수)까지 기준입니다. 다음 판정일은 1/4(월)·1/5(화)·1/6(수)입니다.</p>
   <div class="tw"><table class="t">
     <thead><tr><th>테마</th><th>조건</th><th>과거 기록</th><th>이 조건이면</th></tr></thead>
     <tbody>      <tr><th scope="row">제약·바이오</th><td>12/28 16 → 12/29 12 → 12/30 19종목 (JP모건 헬스케어 콘퍼런스 기술수출 기대·의료AI 건강보험 등재)</td><td>3일 안 재급등 71%(20/28), 평소 73%. 우위 없음. 다만 12/28·12/29 급등은 모두 성공</td><td>12/30 급등분은 1/4~1/6 판정. 콘퍼런스 전후 재료 소멸 여부. 급등일 종가 매수 5일 뒤 평균은 −2.0%</td></tr>
@@ -320,110 +297,7 @@ svg.spk circle{fill:var(--bar)}
   <p class="note"><b>확률이 높지는 않습니다.</b> 과거 재급등 107번에서 이렇게 뽑은 5종목 중 다시 오른 것은 평균 21%(5개 중 1개꼴)로, 테마 구성 종목 전체의 13%보다 나은 정도입니다. 테마가 다시 급등했을 때의 확률이라, 급등하지 않으면 해당되지 않습니다. 과거에 후보 5종목을 급등일 종가에 샀다면 3거래일 뒤 코스닥보다 평균 0.7%, 조건이 맞은 날 종가에 샀다면 0.9% 낮았습니다(12/31 계산).</p>
 </section>
 
-<section id="verify">
-  <h2>재순환 확률 검증</h2>
-  <p class="lede">위 확률이 매매에 쓸 만한 신호인지 확인했습니다. 가격은 KRX 종가 등락률(9/1~12/30, 82거래일)입니다.</p>
-  <ul class="plain">
-    <li><b>다시 돈다고 해서 수익이 난 것은 아닙니다.</b> 급등한 날 그 테마로 표에 오른 종목을 같은 금액씩 종가에 샀다고 치면, 3거래일 뒤 평균 수익률은 <span class='up'>+0.2%</span>이고 오른 경우는 50%였습니다(193번). 재급등에 성공한 110번은 평균 <span class='up'>+2.9%</span>, 실패한 83번은 <span class='dn'>−3.5%</span>로, 맞혔을 때 버는 폭보다 틀렸을 때 잃는 폭이 컸습니다.</li>
-    <li><b>확률 예측이 평소 확률을 조금 앞섰지만 확정은 이릅니다.</b> 과거 급등 87번에 대해 '그날까지의 자료만으로 낸 확률'을 실제 결과와 맞춰 봤습니다. 오차 점수는 0.178로 항상 50%라고 한 예측(0.250)보다 낮았고, 평소 확률만 쓴 예측(0.203)보다도 0.025 낮았습니다. 다만 차이가 작고 최근 급등이 몇 개 테마의 연속 흐름에 몰려 있어, 급등 신호가 쓸모 있다고 확정하기에는 이릅니다.</li>
-    <li><b>시장 국면.</b> 코스피가 20일선 위였던 날의 급등은 64%(49/77)가 3일 안에 다시 돌았고 3일 뒤 평균 <span class='up'>+1.3%</span>, 아래였던 날은 53%(61/116)·<span class='dn'>−0.5%</span>였습니다. 두 오차 범위가 겹쳐 재급등 확률 차이는 아직 확정할 수 없습니다. 3일 뒤 수익률은 20일선 아래에서 더 나빴습니다. 12/30 현재 코스피는 20일선보다 0.7% 아래, 외국인 5일 누적은 −0.5조원입니다.</li>
-  </ul>
 
-  <h3 class="vh">급등일 종가에 샀다면</h3>
-  <div class="tw"><table class="t">
-    <thead><tr><th>구분</th><th>급등 횟수</th><th>1일 뒤</th><th>3일 뒤</th><th>5일 뒤</th><th>3일 뒤 오른 비율</th><th>전 종목 평균 대비 (3일)</th><th>대장주 3일 뒤</th><th>5일 중 최대 낙폭</th></tr></thead>
-    <tbody><tr><th scope='row'>전체 (모든 섹터)</th><td class='num'>193</td><td class='num'><span class='up'>+0.6%</span></td><td class='num'><b><span class='up'>+0.2%</span></b></td><td class='num'><span class='dn'>−0.3%</span></td><td class='num'>50%</td><td class='num'><span class='up'>+0.2%p</span></td><td class='num'><span class='dn'>−0.2%</span></td><td class='num'><span class='dn'>−5.5%</span></td></tr>
-<tr><th scope='row'>3일 안 재급등 성공</th><td class='num'>110</td><td class='num'><span class='up'>+1.5%</span></td><td class='num'><span class='up'>+2.9%</span></td><td class='num'><span class='up'>+3.0%</span></td><td class='num'>66%</td><td class='num'><span class='up'>+2.8%p</span></td><td class='num'><span class='up'>+3.6%</span></td><td class='num'><span class='dn'>−3.9%</span></td></tr>
-<tr><th scope='row'>3일 안 재급등 실패</th><td class='num'>83</td><td class='num'><span class='dn'>−0.9%</span></td><td class='num'><span class='dn'>−3.5%</span></td><td class='num'><span class='dn'>−4.6%</span></td><td class='num'>28%</td><td class='num'><span class='dn'>−3.3%p</span></td><td class='num'><span class='dn'>−5.3%</span></td><td class='num'><span class='dn'>−7.7%</span></td></tr>
-<tr><th scope='row'>로봇·피지컬AI</th><td class='num'>23</td><td class='num'><span class='up'>+1.0%</span></td><td class='num'><span class='up'>+3.1%</span></td><td class='num'><span class='up'>+2.6%</span></td><td class='num'>74%</td><td class='num'><span class='up'>+3.3%p</span></td><td class='num'><span class='up'>+3.8%</span></td><td class='num'><span class='dn'>−3.1%</span></td></tr>
-<tr><th scope='row'>반도체</th><td class='num'>32</td><td class='num'><span class='up'>+0.1%</span></td><td class='num'><span class='dn'>−0.6%</span></td><td class='num'><span class='dn'>−0.4%</span></td><td class='num'>47%</td><td class='num'><span class='up'>+0.1%p</span></td><td class='num'><span class='dn'>−0.4%</span></td><td class='num'><span class='dn'>−6.2%</span></td></tr>
-<tr><th scope='row'>제약·바이오</th><td class='num'>28</td><td class='num'><span class='up'>+1.2%</span></td><td class='num'><span class='up'>+0.1%</span></td><td class='num'><span class='dn'>−0.2%</span></td><td class='num'>54%</td><td class='num'><span class='up'>+0.0%p</span></td><td class='num'><span class='dn'>−2.3%</span></td><td class='num'><span class='dn'>−5.8%</span></td></tr>
-<tr><th scope='row'>보안·양자</th><td class='num'>20</td><td class='num'><span class='up'>+0.8%</span></td><td class='num'><span class='up'>+0.4%</span></td><td class='num'><span class='up'>+0.6%</span></td><td class='num'>45%</td><td class='num'><span class='dn'>−0.2%p</span></td><td class='num'><span class='up'>+2.6%</span></td><td class='num'><span class='dn'>−5.7%</span></td></tr>
-<tr><th scope='row'>2차전지</th><td class='num'>11</td><td class='num'><span class='dn'>−0.8%</span></td><td class='num'><span class='dn'>−2.3%</span></td><td class='num'><span class='dn'>−2.8%</span></td><td class='num'>36%</td><td class='num'><span class='dn'>−0.9%p</span></td><td class='num'><span class='dn'>−4.9%</span></td><td class='num'><span class='dn'>−7.8%</span></td></tr>
-</tbody>
-  </table></div>
-  <p class="note">급등일에 그 테마로 표에 오른 종목을 같은 금액씩 종가에 사서 1·3·5거래일 뒤 종가에 판 평균입니다(수수료·세금 제외). 섹터는 급등 10번 이상만 실었습니다.</p>
-
-  <h3 class="vh">테마 강도 지수 (12/30 종가 기준, 상위 8개)</h3>
-  <div class="tw"><table class="t">
-    <thead><tr><th>테마</th><th>단계</th><th>강도</th><th>3일 변화</th><th>최근 20일</th><th>대장주 (거래대금 상위 3)</th></tr></thead>
-    <tbody><tr><th scope='row'>2차전지</th><td><span class='pill lead'>과열</span></td><td class='num'><b>96</b></td><td class='num'><span class='up'>+30</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,8.1 6.2,7.6 10.4,12.6 14.6,13.8 18.8,11.8 23.1,10.8 27.3,8.4 31.5,11.6 35.7,7.4 39.9,12.1 44.1,8.6 48.3,12.9 52.5,12.9 56.7,14.2 60.9,12.1 65.2,6.8 69.4,7.4 73.6,9.0 77.8,5.4 82.0,2.6'/><circle cx='82' cy='2.6' r='2.2'/></svg></td><td class='dim'>데스틴파워, 삼성SDI, 포스코퓨처엠</td></tr>
-<tr><th scope='row'>AI·SW</th><td><span class='pill lead'>과열</span></td><td class='num'><b>95</b></td><td class='num'><span class='up'>+29</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,7.0 6.2,5.4 10.4,7.4 14.6,7.3 18.8,6.6 23.1,3.6 27.3,4.1 31.5,4.7 35.7,4.6 39.9,5.2 44.1,6.2 48.3,6.2 52.5,6.8 56.7,3.4 60.9,6.0 65.2,6.6 69.4,7.4 73.6,6.2 77.8,2.8 82.0,2.8'/><circle cx='82' cy='2.8' r='2.2'/></svg></td><td class='dim'>제논, 다비오, 인터엑스</td></tr>
-<tr><th scope='row'>보안·양자</th><td><span class='pill lead'>과열</span></td><td class='num'><b>95</b></td><td class='num'><span class='up'>+23</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,6.5 6.2,4.9 10.4,4.9 14.6,2.2 18.8,2.5 23.1,3.1 27.3,4.6 31.5,7.9 35.7,3.9 39.9,5.5 44.1,5.8 48.3,6.0 52.5,4.9 56.7,5.5 60.9,6.0 65.2,5.5 69.4,6.6 73.6,5.4 77.8,4.2 82.0,2.8'/><circle cx='82' cy='2.8' r='2.2'/></svg></td><td class='dim'>제논, 엔키화이트햇, 안랩</td></tr>
-<tr><th scope='row'>희토류</th><td><span class='pill lead'>과열</span></td><td class='num'><b>93</b></td><td class='num'><span class='dn'>−0</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,6.8 6.2,6.2 10.4,7.4 14.6,4.7 18.8,4.7 23.1,5.5 27.3,4.7 31.5,7.3 35.7,4.9 39.9,10.6 44.1,10.2 48.3,14.2 52.5,11.4 56.7,11.1 60.9,8.4 65.2,2.2 69.4,3.1 73.6,2.5 77.8,4.6 82.0,3.1'/><circle cx='82' cy='3.1' r='2.2'/></svg></td><td class='dim'>고려아연, LS에코에너지, 제이에스링크</td></tr>
-<tr><th scope='row'>제약·바이오</th><td><span class='pill lead'>과열</span></td><td class='num'><b>93</b></td><td class='num'><span class='up'>+41</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,9.8 6.2,10.0 10.4,12.4 14.6,11.8 18.8,11.4 23.1,7.9 27.3,5.7 31.5,9.8 35.7,5.5 39.9,6.5 44.1,6.6 48.3,10.8 52.5,9.7 56.7,7.3 60.9,5.4 65.2,7.1 69.4,9.7 73.6,8.2 77.8,4.6 82.0,3.1'/><circle cx='82' cy='3.1' r='2.2'/></svg></td><td class='dim'>셀트리온, 삼성바이오로직스, 알테오젠</td></tr>
-<tr><th scope='row'>연료전지</th><td><span class='pill lead'>과열</span></td><td class='num'><b>92</b></td><td class='num'><span class='up'>+68</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,3.4 6.2,2.8 10.4,8.2 14.6,14.0 18.8,15.9 23.1,15.0 27.3,14.3 31.5,15.6 35.7,11.8 39.9,13.0 44.1,11.0 48.3,11.0 52.5,10.2 56.7,9.4 60.9,13.2 65.2,14.3 69.4,14.2 73.6,13.4 77.8,6.6 82.0,3.3'/><circle cx='82' cy='3.3' r='2.2'/></svg></td><td class='dim'>서진시스템, 비나텍, 한온시스템</td></tr>
-<tr><th scope='row'>태양광</th><td><span class='pill lead'>과열</span></td><td class='num'><b>88</b></td><td class='num'><span class='up'>+66</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,5.8 6.2,4.4 10.4,6.5 14.6,10.2 18.8,12.2 23.1,14.0 27.3,12.4 31.5,15.0 35.7,11.8 39.9,12.1 44.1,9.8 48.3,11.4 52.5,10.6 56.7,10.0 60.9,13.0 65.2,12.9 69.4,14.6 73.6,11.9 77.8,5.4 82.0,3.9'/><circle cx='82' cy='3.9' r='2.2'/></svg></td><td class='dim'>주성엔지니어링, 효성중공업, 한화솔루션</td></tr>
-<tr><th scope='row'>우주항공</th><td><span class='pill lead'>과열</span></td><td class='num'><b>81</b></td><td class='num'><span class='up'>+4</span></td><td><svg class='spk' viewBox='0 0 84 20' width='84' height='20' role='img' aria-label='최근 20거래일 강도 흐름'><polyline points='2.0,4.2 6.2,3.8 10.4,5.2 14.6,6.8 18.8,9.2 23.1,8.6 27.3,8.4 31.5,11.4 35.7,6.8 39.9,7.9 44.1,6.5 48.3,8.1 52.5,9.5 56.7,9.2 60.9,5.7 65.2,5.7 69.4,5.7 73.6,6.3 77.8,4.7 82.0,5.0'/><circle cx='82' cy='5.0' r='2.2'/></svg></td><td class='dim'>하나에어로, 미래에셋벤처투자, LIG디펜스앤에어로스페이스</td></tr>
-</tbody>
-  </table></div>
-  <p class="note">12/30 종가 기준으로 과열 단계는 2차전지, AI·SW, 보안·양자, 희토류, 제약·바이오, 연료전지, 태양광, 우주항공입니다. 강도는 테마 종목의 거래대금 비중, 오른 종목 비율, 대장주 초과수익을 그 테마의 자기 과거와 견준 백분위(0~100)입니다.</p>
-
-  <h3 class="vh">시장 국면별</h3>
-  <div class="tw"><table class="t">
-    <thead><tr><th>급등일의 국면</th><th>거래일</th><th>3일 안 재급등</th><th>95% 오차 범위</th><th>3일 뒤 수익률</th><th>오른 비율</th><th>전 종목 대비</th></tr></thead>
-    <tbody><tr><th scope='row'>코스피 20일선 위</th><td class='num'>32일</td><td class='num'><b>64%</b> <span class='dim'>49/77</span></td><td class='num'>52% ~ 73%</td><td class='num'><span class='up'>+1.3%</span></td><td class='num'>55%</td><td class='num'><span class='up'>+1.1%p</span></td></tr>
-<tr><th scope='row'>코스피 20일선 아래</th><td class='num'>50일</td><td class='num'><b>53%</b> <span class='dim'>61/116</span></td><td class='num'>44% ~ 61%</td><td class='num'><span class='dn'>−0.5%</span></td><td class='num'>47%</td><td class='num'><span class='dn'>−0.4%p</span></td></tr>
-<tr><th scope='row'>외국인 5일 누적 순매수</th><td class='num'>13일</td><td class='num'><b>55%</b> <span class='dim'>18/33</span></td><td class='num'>38% ~ 70%</td><td class='num'><span class='up'>+1.1%</span></td><td class='num'>58%</td><td class='num'><span class='up'>+1.0%p</span></td></tr>
-<tr><th scope='row'>외국인 5일 누적 순매도</th><td class='num'>69일</td><td class='num'><b>57%</b> <span class='dim'>92/160</span></td><td class='num'>50% ~ 65%</td><td class='num'><span class='up'>+0.0%</span></td><td class='num'>48%</td><td class='num'><span class='up'>+0.1%p</span></td></tr>
-</tbody>
-  </table></div>
-  <p class="note">20일선 위였던 32일은 9/1~10/6 15일과 11/30~12/29 17일에 몰려 있어 국면 차이와 시기 차이를 구분하기 어렵습니다.</p>
-</section>
-
-<section>
-  <h2>지수·업종·수급</h2>
-  <p class="lede">특징주 표는 오른 종목만 실어 시장 전체가 빠진 날을 보여주지 못합니다. 이 칸은 KRX 전 종목·지수 자료(정규장 종가, 12/30까지)와 한국투자증권 투자자별 순매수로 그 빈자리를 채웁니다.</p>
-  <div class="tw"><table class="t">
-    <thead><tr><th>날짜</th><th>코스피</th><th>외국인</th><th>기관</th><th>코스닥</th><th>외국인</th><th>기관</th><th>삼성전자</th><th>SK하이닉스</th><th>삼성전기</th><th>표 종목 / KRX +7%↑</th></tr></thead>
-    <tbody><tr><th scope='row'>12/22</th><td class='num'><span class='dn'>-2.21%</span></td><td class='num'><span class='dn'>-1.1조</span></td><td class='num'><span class='up'>+80억</span></td><td class='num'><span class='dn'>-1.97%</span></td><td class='num'><span class='dn'>-1,752억</span></td><td class='num'><span class='dn'>-1,462억</span></td><td class='num'><span class='dn'>-3.61%</span></td><td class='num'><span class='dn'>-5.21%</span></td><td class='num'><span class='dn'>-5.70%</span></td><td class='num'>28 / 57</td></tr>
-<tr><th scope='row'>12/23</th><td class='num'><span class='up'>+0.97%</span></td><td class='num'><span class='up'>+206억</span></td><td class='num'><span class='up'>+9,561억</span></td><td class='num'><span class='dn'>-0.50%</span></td><td class='num'><span class='dn'>-889억</span></td><td class='num'><span class='dn'>-320억</span></td><td class='num'><span class='up'>+1.06%</span></td><td class='num'><span class='dn'>-0.42%</span></td><td class='num'><span class='dn'>-1.48%</span></td><td class='num'>30 / 57</td></tr>
-<tr><th scope='row'>12/24</th><td class='num'><span class='up'>+0.44%</span></td><td class='num'><span class='dn'>-3,987억</span></td><td class='num'><span class='up'>+1.6조</span></td><td class='num'><span class='dn'>-0.45%</span></td><td class='num'><span class='up'>+401억</span></td><td class='num'><span class='dn'>-485억</span></td><td class='num'><span class='up'>+1.60%</span></td><td class='num'><span class='up'>+0.08%</span></td><td class='num'><span class='up'>+1.18%</span></td><td class='num'>27 / 48</td></tr>
-<tr><th scope='row'>12/28</th><td class='num'><span class='dn'>-2.05%</span></td><td class='num'><span class='up'>+5,300억</span></td><td class='num'><span class='up'>+1.8조</span></td><td class='num'><span class='up'>+0.06%</span></td><td class='num'><span class='up'>+1,860억</span></td><td class='num'><span class='up'>+2,132억</span></td><td class='num'><span class='dn'>-2.72%</span></td><td class='num'><span class='dn'>-3.74%</span></td><td class='num'><span class='dn'>-2.45%</span></td><td class='num'>35 / 82</td></tr>
-<tr><th scope='row'>12/29</th><td class='num'><span class='up'>+1.93%</span></td><td class='num'><span class='dn'>-4,180억</span></td><td class='num'><span class='dn'>-879억</span></td><td class='num'><span class='up'>+3.27%</span></td><td class='num'><span class='up'>+1,697억</span></td><td class='num'><span class='up'>+530억</span></td><td class='num'><span class='up'>+1.34%</span></td><td class='num'><span class='up'>+2.03%</span></td><td class='num'><span class='up'>+0.44%</span></td><td class='num'>50 / 171</td></tr>
-<tr><th scope='row'>12/30</th><td class='num'><span class='dn'>-1.16%</span></td><td class='num'><span class='dn'>-2,431억</span></td><td class='num'><span class='dn'>-9,284억</span></td><td class='num'><span class='up'>+2.27%</span></td><td class='num'><span class='up'>+669억</span></td><td class='num'><span class='up'>+2,262억</span></td><td class='num'><span class='dn'>-2.76%</span></td><td class='num'><span class='dn'>-2.85%</span></td><td class='num'><span class='dn'>-3.58%</span></td><td class='num'>48 / 142</td></tr>
-</tbody>
-  </table></div>
-  <p class="note">"표 종목 / KRX +7%↑"은 특징주 표에 실린 상승 종목 수와, KRX 종가 기준으로 7% 이상 오른 전체 종목 수입니다. 외국인·기관은 그 시장 전체 순매수 금액입니다.</p>
-  <ul class="plain" style="margin-top:14px">
-    <li><b>12/30(수, 올해 마지막 거래일) 코스피 −1.16%(5,177.80)·코스닥 +2.27%(779.11)로 갈렸습니다.</b> 미국 반도체지수 하락(12/29 −1.94%)에 코스피 전기·전자가 −2.31% 내렸고, 외국인 −2,431억원·기관 −9,284억원을 개인 +1조1,490억원이 받았습니다. 코스피도 제약 +5.59%·운송·창고 +2.34%·금속 +1.85%는 올랐습니다. 코스닥은 외국인 +669억원·기관 +2,262억원에 제약 +4.25%·IT 서비스 +3.47%가 올라 5거래일 +4.7%입니다.</li>
-    <li><b>12/29(화) 코스피 +1.93%(5,238.44)·코스닥 +3.27%(761.80)로 함께 올랐습니다.</b> 배당락일인데도 전날 낙폭을 대부분 되찾았습니다. 코스피는 개인 +5,237억원이 샀고 외국인 −4,180억원·기관 −879억원입니다. 코스닥은 외국인 +1,697억원·기관 +530억원입니다. 코스피 건설 +4.67%·기계·장비 +3.96%·화학 +3.19%, 코스닥 제약 +5.21%·금속 +4.92%·전기·전자 +3.97%가 올랐습니다.</li>
-    <li><b>12/28(월) 코스피 −2.05%(5,139.09), 코스닥 +0.06%(737.70).</b> 미국 반도체 수출통제법 발효 수순과 대주주 양도세를 피하려는 개인 매도(−2조2,849억원)가 겹쳤습니다. 외국인 +5,300억원·기관 +1조8,038억원이 받았지만 전기·전자가 −2.88% 내렸습니다. 코스닥은 외국인 +1,860억원·기관 +2,132억원으로 버텼습니다.</li>
-    <li><b>12/30 시장 필터는 코스피 중립, 코스닥 공격입니다.</b> 코스피는 12/28 중립 → 12/29 공격 → 12/30 중립으로 20일선을 오르내리고 있습니다. 종가 5,177.80이 20일선(5,216)보다 0.7% 아래지만 20일선은 5거래일 전(5,156)보다 높아 방어는 아닙니다. 1/4 종가가 약 5,209 위면 다시 공격입니다. 코스닥은 종가 779.11이 20일선(738)보다 5.6% 위입니다.</li>
-    <li><b>10/29~12/30 누적으로 코스피 외국인은 24.3조원 순매도입니다.</b> 기관은 12.1조원 순매수, 개인은 9.1조원 순매도입니다.</li>
-  </ul>
-
-  <div class="two" style="margin-top:16px">
-    <div class="panel"><h3>5거래일 업종 등락률 상위 (12/22 종가 → 12/30 종가)</h3>
-      <div class="tw"><table class="t"><thead><tr><th>업종</th><th>5일</th><th>12/30</th><th>거래대금</th></tr></thead><tbody><tr><th scope='row'>제약 <span class='dim'>코스피</span></th><td class='num'><span class='up'>+9.75%</span></td><td class='num'><span class='up'>+5.59%</span></td><td class='num'>456십억</td></tr>
-<tr><th scope='row'>제약 <span class='dim'>코스닥</span></th><td class='num'><span class='up'>+8.94%</span></td><td class='num'><span class='up'>+4.25%</span></td><td class='num'>392십억</td></tr>
-<tr><th scope='row'>금융 <span class='dim'>코스닥</span></th><td class='num'><span class='up'>+8.67%</span></td><td class='num'><span class='up'>+4.99%</span></td><td class='num'>392십억</td></tr>
-<tr><th scope='row'>IT 서비스 <span class='dim'>코스닥</span></th><td class='num'><span class='up'>+6.32%</span></td><td class='num'><span class='up'>+3.47%</span></td><td class='num'>3,830십억</td></tr>
-<tr><th scope='row'>오락·문화 <span class='dim'>코스닥</span></th><td class='num'><span class='up'>+5.79%</span></td><td class='num'><span class='up'>+5.43%</span></td><td class='num'>81십억</td></tr></tbody></table></div></div>
-    <div class="panel"><h3>5거래일 업종 등락률 하위</h3>
-      <div class="tw"><table class="t"><thead><tr><th>업종</th><th>5일</th><th>12/30</th><th>거래대금</th></tr></thead><tbody><tr><th scope='row'>의료·정밀기기 <span class='dim'>코스피</span></th><td class='num'><span class='dn'>-3.56%</span></td><td class='num'><span class='dn'>-0.46%</span></td><td class='num'>43십억</td></tr>
-<tr><th scope='row'>통신 <span class='dim'>코스닥</span></th><td class='num'><span class='dn'>-3.32%</span></td><td class='num'><span class='up'>+1.18%</span></td><td class='num'>11십억</td></tr>
-<tr><th scope='row'>전기·전자 <span class='dim'>코스피</span></th><td class='num'><span class='dn'>-2.10%</span></td><td class='num'><span class='dn'>-2.31%</span></td><td class='num'>5,988십억</td></tr>
-<tr><th scope='row'>출판·매체복제 <span class='dim'>코스닥</span></th><td class='num'><span class='dn'>-1.94%</span></td><td class='num'><span class='up'>+1.45%</span></td><td class='num'>0십억</td></tr>
-<tr><th scope='row'>운송·창고 <span class='dim'>코스닥</span></th><td class='num'><span class='dn'>-1.20%</span></td><td class='num'><span class='dn'>-0.50%</span></td><td class='num'>0십억</td></tr></tbody></table></div></div>
-  </div>
-  <h3 style="margin:22px 0 8px;font-size:15px">테마 종목 전체의 등락 (최근 5거래일)</h3>
-  <p class="lede">기간 중 특징주 표에 그 테마로 한 번이라도 오른 종목 전체를 KRX 종가로 다시 묶었습니다. 위 줄은 거래대금 가중 평균 등락률, 아래 줄은 테마 종목 거래대금 합계입니다.</p>
-  <div class="tw"><table class="t">
-    <thead><tr><th>테마</th><th>12/23</th><th>12/24</th><th>12/28</th><th>12/29</th><th>12/30</th></tr></thead>
-    <tbody><tr><th scope='row'>반도체 <span class='dim'>177종목</span></th><td class='num'><span class='up'>+1.0%</span><br><span class='dim'>3.6조</span></td><td class='num'><span class='dn'>-0.3%</span><br><span class='dim'>3.5조</span></td><td class='num'><span class='dn'>-2.9%</span><br><span class='dim'>4.7조</span></td><td class='num'><span class='up'>+5.6%</span><br><span class='dim'>4.3조</span></td><td class='num'><span class='up'>+0.9%</span><br><span class='dim'>3.5조</span></td></tr>
-<tr><th scope='row'>제약·바이오 <span class='dim'>182종목</span></th><td class='num'><span class='dn'>-2.0%</span><br><span class='dim'>1.1조</span></td><td class='num'><span class='dn'>-3.6%</span><br><span class='dim'>8,527억</span></td><td class='num'><span class='up'>+7.1%</span><br><span class='dim'>1.4조</span></td><td class='num'><span class='up'>+6.3%</span><br><span class='dim'>1.4조</span></td><td class='num'><span class='up'>+6.3%</span><br><span class='dim'>1.7조</span></td></tr>
-<tr><th scope='row'>2차전지 <span class='dim'>73종목</span></th><td class='num'><span class='dn'>-0.8%</span><br><span class='dim'>8,891억</span></td><td class='num'><span class='dn'>-1.4%</span><br><span class='dim'>6,321억</span></td><td class='num'><span class='up'>+1.3%</span><br><span class='dim'>6,497억</span></td><td class='num'><span class='up'>+15.4%</span><br><span class='dim'>1.4조</span></td><td class='num'><span class='up'>+8.3%</span><br><span class='dim'>1.5조</span></td></tr>
-<tr><th scope='row'>보안·양자 <span class='dim'>73종목</span></th><td class='num'><span class='up'>+4.2%</span><br><span class='dim'>2.1조</span></td><td class='num'><span class='up'>+87.0%</span><br><span class='dim'>3.6조</span></td><td class='num'><span class='up'>+9.2%</span><br><span class='dim'>2.3조</span></td><td class='num'><span class='up'>+4.8%</span><br><span class='dim'>3.1조</span></td><td class='num'><span class='up'>+9.4%</span><br><span class='dim'>3.2조</span></td></tr>
-<tr><th scope='row'>광통신·통신장비 <span class='dim'>41종목</span></th><td class='num'><span class='up'>+5.7%</span><br><span class='dim'>4,896억</span></td><td class='num'><span class='dn'>-0.6%</span><br><span class='dim'>3,422억</span></td><td class='num'><span class='up'>+7.2%</span><br><span class='dim'>4,650억</span></td><td class='num'><span class='up'>+2.7%</span><br><span class='dim'>3,770억</span></td><td class='num'><span class='up'>+0.2%</span><br><span class='dim'>2,542억</span></td></tr>
-<tr><th scope='row'>로봇·피지컬AI <span class='dim'>112종목</span></th><td class='num'><span class='dn'>-1.5%</span><br><span class='dim'>1.4조</span></td><td class='num'><span class='up'>+5.4%</span><br><span class='dim'>2.1조</span></td><td class='num'><span class='up'>+1.2%</span><br><span class='dim'>2.0조</span></td><td class='num'><span class='up'>+4.4%</span><br><span class='dim'>1.9조</span></td><td class='num'><span class='up'>+2.0%</span><br><span class='dim'>1.6조</span></td></tr>
-<tr><th scope='row'>전력설비 <span class='dim'>18종목</span></th><td class='num'><span class='up'>+5.2%</span><br><span class='dim'>4,372억</span></td><td class='num'><span class='dn'>-1.5%</span><br><span class='dim'>2,756억</span></td><td class='num'><span class='up'>+7.1%</span><br><span class='dim'>4,388억</span></td><td class='num'><span class='up'>+5.6%</span><br><span class='dim'>4,604억</span></td><td class='num'><span class='dn'>-0.5%</span><br><span class='dim'>3,174억</span></td></tr>
-<tr><th scope='row'>원전·대미투자발전 <span class='dim'>22종목</span></th><td class='num'><span class='up'>+6.8%</span><br><span class='dim'>8,685억</span></td><td class='num'><span class='dn'>-0.9%</span><br><span class='dim'>2,977억</span></td><td class='num'><span class='dn'>-2.0%</span><br><span class='dim'>2,760억</span></td><td class='num'><span class='up'>+4.9%</span><br><span class='dim'>3,158억</span></td><td class='num'><span class='up'>+3.6%</span><br><span class='dim'>3,045억</span></td></tr>
-<tr><th scope='row'>조선 <span class='dim'>16종목</span></th><td class='num'><span class='up'>+0.7%</span><br><span class='dim'>1,029억</span></td><td class='num'><span class='dn'>-1.4%</span><br><span class='dim'>716억</span></td><td class='num'><span class='dn'>-3.8%</span><br><span class='dim'>1,097억</span></td><td class='num'><span class='up'>+4.8%</span><br><span class='dim'>1,064억</span></td><td class='num'><span class='up'>+1.8%</span><br><span class='dim'>804억</span></td></tr>
-<tr><th scope='row'>방산 <span class='dim'>24종목</span></th><td class='num'><span class='up'>+0.9%</span><br><span class='dim'>2,057억</span></td><td class='num'><span class='up'>+0.4%</span><br><span class='dim'>1,715억</span></td><td class='num'><span class='dn'>-0.6%</span><br><span class='dim'>1,787억</span></td><td class='num'><span class='up'>+8.4%</span><br><span class='dim'>3,062억</span></td><td class='num'><span class='up'>+0.2%</span><br><span class='dim'>1,812억</span></td></tr>
-</tbody>
-  </table></div>
-</section>
 
 
 <section>
@@ -486,34 +360,13 @@ svg.spk circle{fill:var(--bar)}
 </section>
 
 <section>
-  <h2>일별 폭과 과열 지표</h2>
-  <p class="lede">최근 10거래일의 특징주 수, 상한가 수(신규상장 제외), 신규상장 거래대금입니다. 기간 평균은 하루 40.5종목·상한가 6.5개이고, 최대는 특징주 12/21 83종목·상한가 11/30 21개입니다. 1위 테마는 신규상장을 뺀 표 거래대금 비중으로 골랐습니다.</p>
-  <div class="tw"><table class="t">
-    <thead><tr><th>날짜</th><th>특징주 수</th><th>상한가</th><th>표 거래대금</th><th>신규상장</th><th>1위 테마</th><th>거래대금 1위 (신규상장 제외)</th></tr></thead>
-    <tbody><tr><th scope='row'>12/16</th><td class='barcell'><span class='bar' style='width:45%'></span><span class='barv'>37</span></td><td class='num'>8</td><td class='num'>1.5조</td><td class='num'>–</td><td>반도체 <span class='dim'>42% · 14종목</span></td><td>한국피아이엠 <span class='dim'>2,770억</span></td></tr>
-<tr><th scope='row'>12/17</th><td class='barcell'><span class='bar' style='width:54%'></span><span class='barv'>45</span></td><td class='num'>6</td><td class='num'>3.4조</td><td class='num'>–</td><td>보안·양자 <span class='dim'>70% · 11종목</span></td><td>엔키화이트햇 <span class='dim'>1.1조</span></td></tr>
-<tr><th scope='row'>12/18</th><td class='barcell'><span class='bar' style='width:52%'></span><span class='barv'>43</span></td><td class='num'>4</td><td class='num'>3.2조</td><td class='num'>1.7조</td><td>보안·양자 <span class='dim'>39% · 10종목</span></td><td>다우데이타 <span class='dim'>1,812억</span></td></tr>
-<tr><th scope='row'>12/21</th><td class='barcell'><span class='bar' style='width:100%'></span><span class='barv'>83</span></td><td class='num'>15</td><td class='num'>4.7조</td><td class='num'>9,445억</td><td>로봇·피지컬AI <span class='dim'>44% · 6종목</span></td><td>현대차 <span class='dim'>1.2조</span></td></tr>
-<tr><th scope='row'>12/22</th><td class='barcell'><span class='bar' style='width:34%'></span><span class='barv'>28</span></td><td class='num'>2</td><td class='num'>2.5조</td><td class='num'>1.1조</td><td>제약·바이오 <span class='dim'>31% · 6종목</span></td><td>한컴위드 <span class='dim'>2,775억</span></td></tr>
-<tr><th scope='row'>12/23</th><td class='barcell'><span class='bar' style='width:36%'></span><span class='barv'>30</span></td><td class='num'>4</td><td class='num'>4.1조</td><td class='num'>8,593억</td><td>원전·대미투자발전 <span class='dim'>35% · 7종목</span></td><td>엔키화이트햇 <span class='dim'>9,179억</span></td></tr>
-<tr><th scope='row'>12/24</th><td class='barcell'><span class='bar' style='width:33%'></span><span class='barv'>27</span></td><td class='num'>1</td><td class='num'>3.3조</td><td class='num'>1.6조</td><td>로봇·피지컬AI <span class='dim'>42% · 5종목</span></td><td>아주IB투자 <span class='dim'>3,363억</span></td></tr>
-<tr><th scope='row'>12/28</th><td class='barcell'><span class='bar' style='width:42%'></span><span class='barv'>35</span></td><td class='num'>3</td><td class='num'>2.3조</td><td class='num'>–</td><td>보안·양자 <span class='dim'>40% · 7종목</span></td><td>안랩 <span class='dim'>5,034억</span></td></tr>
-<tr><th scope='row'>12/29</th><td class='barcell'><span class='bar' style='width:60%'></span><span class='barv'>50</span></td><td class='num'>3</td><td class='num'>4.8조</td><td class='num'>–</td><td>2차전지 <span class='dim'>26% · 9종목</span></td><td>삼성SDI <span class='dim'>6,684억</span></td></tr>
-<tr><th scope='row'>12/30</th><td class='barcell'><span class='bar' style='width:58%'></span><span class='barv'>48</span></td><td class='num'>7</td><td class='num'>2.8조</td><td class='num'>–</td><td>보안·양자 <span class='dim'>37% · 9종목</span></td><td>지니언스 <span class='dim'>6,025억</span></td></tr>
-</tbody>
-  </table></div>
-</section>
-
-
-<section>
   <h2>자료의 한계</h2>
   <ul class="plain">
-    <li><b>재순환 확률은 "다시 표에 오를 빈도"이지 수익 확률이 아닙니다.</b> 수익률은 종가 매수·종가 매도를 가정한 과거 평균이고, 9~12월 73거래일의 자료라 다른 시기에 그대로 맞지 않을 수 있습니다.</li>
-    <li>특징주 표는 오른 종목(대략 +7% 이상)만 실어 대형주와 하락일이 빠집니다. '지수·업종·수급' 칸의 KRX 종가 자료와 한국투자증권 수급 자료로 보완했습니다.</li>
+    <li><b>재순환 확률은 "다시 표에 오를 빈도"이지 수익 확률이 아닙니다.</b> 수익률은 종가 매수·종가 매도를 가정한 과거 평균이고, 2026년 9~12월 자료라 다른 시기에 그대로 맞지 않을 수 있습니다.</li>
+    <li>특징주 표는 오른 종목(대략 +7% 이상)만 실어 대형주와 하락일이 빠집니다.</li>
     <li><b>특징주 표의 등락률은 장중 값이라 종가와 다를 때가 있습니다</b>(표 2,015건 중 12%가 KRX 종가 등락률과 3%p 이상 차이). 테마 분류는 표로, 수익률은 KRX 종가로 계산했습니다.</li>
     <li>테마 분류는 표의 사유 문구 기준이고, 사유에 두 테마가 적힌 종목은 양쪽에 셌습니다. 자릿수가 빠진 등락률 같은 명백한 오타는 KRX 값과 대조해 고쳤습니다.</li>
-    <li>KRX 종가는 다음 영업일에 공개돼 12/15까지 반영했습니다. 12/16 종목별 값은 한국투자증권 밤 조회 값이라 장 마감 뒤 거래가 섞여 KRX 종가와 다를 수 있습니다.</li>
-    <li>"반도체가 오르는 날 보안·소프트웨어가 덜 오른다" 같은 집계는 같은 날 종목 수를 센 것이고 인과를 보인 것이 아닙니다.</li>
+    <li>KRX 종가는 다음 영업일에 공개됩니다. 공개 전인 날의 종목별 값은 한국투자증권 밤 조회 값이라 장 마감 뒤 거래가 섞여 KRX 종가와 다를 수 있습니다.</li>
   </ul>
 </section>
 
